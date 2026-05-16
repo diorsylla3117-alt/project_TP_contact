@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tableaux</title>
+    <link rel="stylesheet" href="css/bootstrap.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="text-center text-uppercase text-primary">Gestion contacts</h1>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card">
+            <div class="card-header">contact ajouter</div>
+            <div class="card-body">
+              <form action="">
+                <input type="text" id="indice" hidden />
+                <div class="form-group">
+                  <label for="">Prenom</label>
+                  <input type="text" id="Prenom" class="form-control" />
+                </div>
+                <div class="form-group">
+                  <label for="">Nom</label>
+                  <input type="text" id="nom" class="form-control" />
+                </div>
+                <div class="form-group">
+                  <label for="">Tel</label>
+                  <input type="tel" id="tel" class="form-control o" />
+                </div>
+                <div class="mt-2">
+                  <button
+                    class="btn btn-success bnt-sm"type="button"id="btn-ajout">Ajouter
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <input type="text"placeholder="Recherche" id="recherche" oninput="rechercher()"/>
+          <table class="table table-bordered">
+            <thead>
+              <tr>
+                <th>N</th>
+                <th>Prenom</th>
+                <th>Nom</th>
+                <th>Telephone</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="liste_contact"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="d-flex justify-content-center align-items-center gap-3 mt-2">
+  <button class="btn btn-primary btn-sm" id="btnPrec" onclick="changerPage(-1)">◀ Précédent</button> // Bouton pour aller à la page précédente
+  <span id="pageInfo" class="fw-bold"></span>
+  <button class="btn btn-primary btn-sm" id="btnSuiv" onclick="changerPage(1)">Suivant ▶</button>  // Bouton pour aller à la page suivante
+</div>
+    </div>
+    <script async src="script.js"></script>
+  </body>
+</html>
